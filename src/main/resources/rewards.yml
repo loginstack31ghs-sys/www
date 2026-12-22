@@ -1,0 +1,5 @@
+# Konsol komutlari; %player% oyuncu adidir
+winner:
+  - 'xp add %player% 100'
+participant:
+  - 'xp add %player% 10'

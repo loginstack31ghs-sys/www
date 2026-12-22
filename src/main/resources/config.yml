@@ -1,0 +1,25 @@
+generation:
+  blocks-per-tick: 2000
+  max-millis-per-tick: 10
+game:
+  min-players: 2
+  countdown: 30
+  full-countdown: 10
+  grace-seconds: 10
+  end-seconds: 8
+  default-kit: warrior
+floor:
+  first-delay: 90
+  interval: 30
+  amount: 1
+  material: MAGMA_BLOCK
+  blocks-per-tick: 2000
+database:
+  type: sqlite   # sqlite veya mysql
+  host: localhost
+  port: 3306
+  name: woolwars
+  user: root
+  password: ''
+lobby:
+  teleport-on-join: true

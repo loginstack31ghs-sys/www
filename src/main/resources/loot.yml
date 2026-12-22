@@ -1,0 +1,12 @@
+items-per-chest: 7
+categories:
+  weapon: {weight: 8, items: ['STONE_SWORD', 'IRON_SWORD', 'STONE_AXE', 'BOW']}
+  armor: {weight: 10, items: ['LEATHER_CHESTPLATE', 'CHAINMAIL_HELMET', 'CHAINMAIL_CHESTPLATE', 'IRON_LEGGINGS', 'IRON_BOOTS', 'IRON_HELMET']}
+  food: {weight: 12, items: ['COOKED_BEEF:2-4', 'BREAD:2-4', 'GOLDEN_APPLE']}
+  block: {weight: 14, items: ['WHITE_WOOL:8-24', 'OAK_PLANKS:8-16']}
+  arrow: {weight: 6, items: ['ARROW:4-10']}
+  potion: {weight: 4, items: ['special:heal_orb', 'special:berserk_dust']}
+  material: {weight: 36, items: ['STRING:2-4', 'IRON_INGOT:1-3', 'GOLD_INGOT:1-2', 'GUNPOWDER:1-2', 'FEATHER:2-4', 'REDSTONE:2-4', 'INK_SAC:1-2', 'SUGAR:1-2', 'APPLE:1-3', 'STICK:1-3', 'SNOWBALL:2-4', 'BLAZE_POWDER:1-2', 'SPIDER_EYE:1-3', 'LAPIS_LAZULI:2-4', 'ENDER_PEARL', 'EMERALD']}
+  special: {weight: 6, items: ['special:leap_feather', 'special:smoke_bomb', 'special:frost_trap', 'special:grapple_hook', 'special:bridge_builder']}
+  rare: {weight: 3, items: ['DIAMOND', 'special:explosive_wool', 'special:shadow_pearl', 'special:venom_dagger', 'special:fire_staff']}
+  legendary: {weight: 1, items: ['special:vampire_sword', 'special:lightning_rod', 'special:guardian_totem', 'special:wind_blade', 'special:gravity_core', 'special:magnet', 'special:swap_stone']}

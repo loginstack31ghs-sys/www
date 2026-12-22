@@ -1,0 +1,54 @@
+warrior:
+  name: '&bSavasci'
+  icon: IRON_SWORD
+  description: ['&a+ Saglam yakin dovus', '&c- Menzili yok', '&7Yetenek: berserk_dust']
+  ability: berserk_dust
+  items: ['STONE_SWORD', 'COOKED_BEEF:6']
+  armor: ['CHAINMAIL_CHESTPLATE', 'LEATHER_BOOTS']
+  health: 20
+  effects: []
+archer:
+  name: '&bOkcu'
+  icon: BOW
+  description: ['&a+ Menzil ve kacis', '&c- 9 kalp', '&7Yetenek: leap_feather']
+  ability: leap_feather
+  items: ['BOW', 'ARROW:16', 'WOODEN_SWORD', 'COOKED_BEEF:6']
+  armor: ['LEATHER_CHESTPLATE']
+  health: 18
+  effects: []
+assassin:
+  name: '&bSuikastci'
+  icon: ENDER_PEARL
+  description: ['&a+ Hizli', '&c- 8 kalp', '&7Yetenek: shadow_pearl']
+  ability: shadow_pearl
+  items: ['STONE_SWORD', 'COOKED_BEEF:5']
+  armor: ['LEATHER_BOOTS']
+  health: 16
+  effects: ['SPEED:0']
+tank:
+  name: '&bTank'
+  icon: IRON_CHESTPLATE
+  description: ['&a+ 12 kalp ve zirh', '&c- Yavas', '&7Yetenek: guardian_totem']
+  ability: guardian_totem
+  items: ['WOODEN_SWORD', 'COOKED_BEEF:6']
+  armor: ['IRON_CHESTPLATE', 'CHAINMAIL_LEGGINGS']
+  health: 24
+  effects: ['SLOWNESS:0']
+engineer:
+  name: '&bMuhendis'
+  icon: PRISMARINE_SHARD
+  description: ['&a+ Bol blok ve kopru', '&c- Zayif vurus', '&7Yetenek: bridge_builder']
+  ability: bridge_builder
+  items: ['STONE_AXE', 'WHITE_WOOL:48', 'SHEARS', 'COOKED_BEEF:5']
+  armor: ['LEATHER_CHESTPLATE']
+  health: 20
+  effects: ['WEAKNESS:0']
+mage:
+  name: '&bBuyucu'
+  icon: BLAZE_ROD
+  description: ['&a+ Alan kontrolu', '&c- 9 kalp, az zirh', '&7Yetenek: frost_trap']
+  ability: frost_trap
+  items: ['WOODEN_SWORD', 'SNOWBALL:4', 'BLAZE_POWDER:2', 'COOKED_BEEF:5']
+  armor: ['LEATHER_LEGGINGS']
+  health: 18
+  effects: []

@@ -1,0 +1,12 @@
+name: WoolWars
+version: '${project.version}'
+main: com.skilecraft.woolwars.WoolWars
+api-version: '1.21'
+softdepend: [WorldEdit]
+commands:
+  ww:
+    description: WoolWars
+    usage: /ww
+permissions:
+  woolwars.admin:
+    default: op

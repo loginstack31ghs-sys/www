@@ -1,0 +1,180 @@
+shadow_pearl:
+  material: ENDER_PEARL
+  name: '&5Golge Incisi'
+  rarity: Nadir
+  lore: ['&7Baktigin yere isinlan.']
+  ability: TELEPORT
+  power: 1
+  cooldown: 8
+  particle: PORTAL
+  sound: 'minecraft:entity.enderman.teleport'
+explosive_wool:
+  material: RED_WOOL
+  name: '&cPatlayici Yun'
+  rarity: Nadir
+  lore: ['&7Hedefte patlama ve geri itme.']
+  ability: EXPLOSION
+  power: 6
+  cooldown: 6
+  particle: EXPLOSION
+  sound: 'minecraft:entity.generic.explode'
+wind_blade:
+  material: IRON_SWORD
+  name: '&bRuzgar Kilici'
+  rarity: Destansi
+  lore: ['&7Rakipleri uzaga savur.']
+  ability: PUSH
+  power: 2
+  cooldown: 12
+  particle: CLOUD
+  sound: 'minecraft:entity.ender_dragon.flap'
+guardian_totem:
+  material: TOTEM_OF_UNDYING
+  name: '&6Koruyucu Totem'
+  rarity: Efsanevi
+  lore: ['&7Gecici savunma.']
+  ability: SHIELD
+  power: 8
+  cooldown: 30
+  particle: TOTEM_OF_UNDYING
+  sound: 'minecraft:item.totem.use'
+frost_trap:
+  material: PACKED_ICE
+  name: '&bBuz Tuzagi'
+  rarity: Nadir
+  lore: ['&7Yakindaki rakipleri yavaslat.']
+  ability: FROST
+  power: 5
+  cooldown: 15
+  particle: SNOWFLAKE
+  sound: 'minecraft:block.glass.break'
+vampire_sword:
+  material: GOLDEN_SWORD
+  name: '&4Vampir Kilici'
+  rarity: Efsanevi
+  lore: ['&7Vurdukca can yenile.']
+  ability: LIFESTEAL
+  power: 0.4
+  cooldown: 2
+  particle: HEART
+  sound: 'minecraft:entity.witch.drink'
+lightning_rod:
+  material: BLAZE_ROD
+  name: '&eSimsek Asasi'
+  rarity: Efsanevi
+  lore: ['&7Nisan aldigina simsek.']
+  ability: LIGHTNING
+  power: 7
+  cooldown: 20
+  particle: END_ROD
+  sound: 'minecraft:entity.lightning_bolt.thunder'
+leap_feather:
+  material: FEATHER
+  name: '&fSicrama Tuyu'
+  rarity: Siradisi
+  lore: ['&7Ileri firla.']
+  ability: LEAP
+  power: 1.5
+  cooldown: 10
+  particle: CLOUD
+  sound: 'minecraft:entity.bat.takeoff'
+smoke_bomb:
+  material: GUNPOWDER
+  name: '&8Sis Bombasi'
+  rarity: Nadir
+  lore: ['&7Kisa sureli gorunmezlik.']
+  ability: INVISIBILITY
+  power: 6
+  cooldown: 20
+  particle: SMOKE
+  sound: 'minecraft:block.fire.extinguish'
+heal_orb:
+  material: MAGMA_CREAM
+  name: '&aSifa Kuresi'
+  rarity: Nadir
+  lore: ['&7Hizli can yenileme.']
+  ability: HEAL
+  power: 5
+  cooldown: 20
+  particle: HAPPY_VILLAGER
+  sound: 'minecraft:entity.player.levelup'
+swap_stone:
+  material: LAPIS_LAZULI
+  name: '&9Takas Tasi'
+  rarity: Destansi
+  lore: ['&7Hedefle yer degistir.']
+  ability: SWAP
+  power: 1
+  cooldown: 18
+  particle: WITCH
+  sound: 'minecraft:entity.enderman.teleport'
+grapple_hook:
+  material: TRIPWIRE_HOOK
+  name: '&7Kanca'
+  rarity: Nadir
+  lore: ['&7Baktigin noktaya atil.']
+  ability: GRAPPLE
+  power: 1.6
+  cooldown: 8
+  particle: CRIT
+  sound: 'minecraft:entity.fishing_bobber.retrieve'
+gravity_core:
+  material: HEART_OF_THE_SEA
+  name: '&3Yercekimi Cekirdegi'
+  rarity: Destansi
+  lore: ['&7Rakipleri havaya kaldir.']
+  ability: LEVITATE
+  power: 3
+  cooldown: 25
+  particle: END_ROD
+  sound: 'minecraft:entity.shulker.shoot'
+berserk_dust:
+  material: BLAZE_POWDER
+  name: '&cOfke Tozu'
+  rarity: Siradisi
+  lore: ['&7Guc ve hiz.']
+  ability: BERSERK
+  power: 6
+  cooldown: 25
+  particle: FLAME
+  sound: 'minecraft:entity.ravager.roar'
+venom_dagger:
+  material: STONE_SWORD
+  name: '&2Zehir Hanceri'
+  rarity: Nadir
+  lore: ['&7Vurdugunu zehirle.']
+  ability: VENOM
+  power: 4
+  cooldown: 6
+  particle: WITCH
+  sound: 'minecraft:entity.spider.hurt'
+fire_staff:
+  material: STICK
+  name: '&6Ates Asasi'
+  rarity: Nadir
+  lore: ['&7Nisan aldigini tutustur.']
+  ability: FIRE
+  power: 4
+  cooldown: 15
+  particle: FLAME
+  sound: 'minecraft:item.firecharge.use'
+bridge_builder:
+  material: PRISMARINE_SHARD
+  name: '&fKopru Kurucu'
+  rarity: Siradisi
+  lore: ['&7Onune yun kopru kur.']
+  ability: BRIDGE
+  power: 8
+  cooldown: 12
+  particle: CLOUD
+  sound: 'minecraft:block.wool.place'
+magnet:
+  material: IRON_NUGGET
+  name: '&7Miknatis'
+  rarity: Destansi
+  lore: ['&7Rakipleri kendine cek.']
+  ability: PULL
+  power: 1.4
+  cooldown: 20
+  particle: CRIT
+  sound: 'minecraft:block.beacon.activate'

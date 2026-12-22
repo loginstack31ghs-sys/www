@@ -1,0 +1,55 @@
+shadow_pearl:
+  ENDER_PEARL: 1
+  INK_SAC: 2
+explosive_wool:
+  STRING: 3
+  GUNPOWDER: 2
+wind_blade:
+  IRON_INGOT: 2
+  FEATHER: 3
+guardian_totem:
+  GOLD_INGOT: 4
+  EMERALD: 1
+frost_trap:
+  SNOWBALL: 4
+  STRING: 1
+vampire_sword:
+  GOLD_INGOT: 2
+  REDSTONE: 4
+  DIAMOND: 1
+lightning_rod:
+  BLAZE_POWDER: 3
+  IRON_INGOT: 2
+leap_feather:
+  FEATHER: 3
+  SUGAR: 1
+smoke_bomb:
+  GUNPOWDER: 2
+  INK_SAC: 1
+heal_orb:
+  APPLE: 3
+  REDSTONE: 2
+swap_stone:
+  LAPIS_LAZULI: 4
+  ENDER_PEARL: 1
+grapple_hook:
+  STRING: 4
+  IRON_INGOT: 1
+gravity_core:
+  FEATHER: 4
+  DIAMOND: 1
+berserk_dust:
+  BLAZE_POWDER: 2
+  SUGAR: 2
+venom_dagger:
+  SPIDER_EYE: 3
+  IRON_INGOT: 1
+fire_staff:
+  BLAZE_POWDER: 2
+  STICK: 2
+bridge_builder:
+  STRING: 4
+  STICK: 2
+magnet:
+  IRON_INGOT: 4
+  REDSTONE: 2
